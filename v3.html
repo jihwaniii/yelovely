@@ -571,8 +571,6 @@ footer .to-top:hover{background:var(--iv);color:var(--ch)}
 .t-pair .t-src,.t-pair>span{color:rgba(253,249,238,.82)!important}
 .t-pair::before{border-color:rgba(253,249,238,.35)!important}
 .spec>div:nth-child(2) *{transition:color .4s var(--ease)}
-@media(hover:hover){.spec>div:nth-child(2):hover,.spec>div:nth-child(2):hover *{color:var(--iv)!important}}
-@media(hover:none){.spec.in>div:nth-child(2),.spec.in>div:nth-child(2) *{color:var(--iv)!important}}
 
 /* tutti 1201: 데이올레 · 생동감 · 탐색 */
 .mdr{font-family:'Melodrama','MICE',serif;font-weight:500;letter-spacing:-.01em}
@@ -707,6 +705,12 @@ html.menu-open{overflow:hidden}
 .t-pair .t-src,.t-pair>span{color:var(--ch2)!important}
 .t-pair::before{border-color:rgba(61,59,50,.22)!important}
 .b4{background:linear-gradient(160deg,rgba(253,249,238,1) 0%,rgba(255,234,128,.45) 55%,rgba(255,234,128,.85) 100%)}
+
+/* 1201e: 스펙 칸 옐로 그라데이션만 */
+.spec>div:nth-child(1){background:linear-gradient(170deg,#FFEA80 0%,#FFEA80 40%,rgba(255,234,128,.45) 100%)!important;--c:linear-gradient(170deg,rgba(255,234,128,.2),rgba(253,249,238,.6))}
+.spec>div:nth-child(2){--c:linear-gradient(170deg,rgba(255,234,128,.85),rgba(255,234,128,.3))}
+.spec>div:nth-child(3){--c:linear-gradient(170deg,rgba(255,234,128,.65),rgba(253,249,238,.4))}
+.spec>div:nth-child(4){--c:linear-gradient(170deg,rgba(255,234,128,.45),rgba(253,249,238,.3))}
 </style>
 </head>
 <body>
