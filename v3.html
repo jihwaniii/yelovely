@@ -756,6 +756,12 @@ html.menu-open{overflow:hidden}
 /* 1201h */
 .stmt p.cap{color:var(--ch)}
 .ed-t b span{font-family:'FreesentationNum','FreesentationKR',sans-serif;font-weight:300;letter-spacing:-.05em}
+
+/* 1201i: 데이올레 연출컷 */
+.sun-disc img{width:100%;height:100%;object-fit:cover;animation:sunKb 16s ease-in-out infinite alternate}
+@keyframes sunKb{to{transform:scale(1.08)}}
+.line .card:first-child .ph.ph-photo img,.card .ph.ph-photo img{width:100%;height:100%;object-fit:cover}
+@media(prefers-reduced-motion:reduce){.sun-disc img{animation:none}}
 </style>
 </head>
 <body>
@@ -793,7 +799,7 @@ html.menu-open{overflow:hidden}
 <section class="sun" id="campaign" aria-label="A little sun, every morning">
   <div class="sun-st">
     <p class="sun-txt">레몬, 비타민C, 엑스트라버진 올리브오일, 유산균, 엽산.<br class="bd"> 좋다는 건 알아도 매일 아침 통을 하나씩 여닫기는 쉽지 않아요.<br class="bd"> 옐러블리는 다섯 가지를 하루 한 포, 두 알에 나눠 담았어요.</p>
-    <div class="sun-clip"><div class="sun-disc" id="sunDisc"><video muted loop playsinline autoplay preload="metadata" poster="images/sun-poster.jpg"><source src="images/sun-loop.mp4" type="video/mp4"></video></div></div>
+    <div class="sun-clip"><div class="sun-disc" id="sunDisc"><img src="images/sun-dayolle.jpg" alt="햇살 드는 테이블 위 데이올레 상자와 파우치" fetchpriority="high"></div></div>
     <i class="sun-line" aria-hidden="true"></i>
     <h1 class="sun-h"><span>A LITTLE SUN,</span><b>EVERY MORNING.</b></h1>
     <p class="sun-cue" aria-hidden="true"><span class="cue-ic"><i></i></span><span class="cue-ar"><i></i><i></i></span>Scroll</p>
@@ -1029,7 +1035,7 @@ html.menu-open{overflow:hidden}
 <section class="sec" style="padding-top:0" id="box">
   <div class="wrap">
     <div class="box">
-      <figure class="box-ph rv"><img src="images/box-open.jpg" alt="데이올레 14일 상자" loading="lazy"></figure>
+      <figure class="box-ph rv"><img src="images/box-duo.jpg" alt="열린 데이올레 상자와 닫힌 상자, 파우치 두 개" loading="lazy"></figure>
       <div class="rv">
         <h2 class="h2">한 상자,<br>14일의 아침.</h2>
         <p class="lead" style="margin-top:20px">얇은 매트 종이 상자 안에 반투명 파우치를 담았어요.<br class="bd"> 과하게 감싸지 않고, 하루치씩 꺼내 가방에 넣으면 끝이에요.</p>
@@ -1092,7 +1098,7 @@ html.menu-open{overflow:hidden}
   <div class="wrap">
     <h2 class="h2 rv">레몬으로 시작하는 세 가지 아침</h2>
     <div class="line">
-      <article class="card rv"><div class="ph"><img src="images/pouch-2pills.png" alt="데이올레 파우치와 2알" loading="lazy"></div><h3>데이올레</h3><p>데일리 팩 · 정제 1알 + 캡슐 1알 · 14일 / 28일</p><span class="tag on">2027.02 와디즈</span></article>
+      <article class="card rv"><div class="ph ph-photo"><img src="images/line-dayolle.jpg" alt="데이올레 열린 상자와 닫힌 상자, 반투명 파우치" loading="lazy"></div><h3>데이올레</h3><p>데일리 팩 · 정제 1알 + 캡슐 1알 · 14일 / 28일</p><span class="tag on">2027.02 와디즈</span></article>
       <article class="card rv"><div class="ph"><img src="images/line-gummy.png" alt="멜팅 레몬 구미 병" loading="lazy"></div><h3>Melting Lemon</h3><p>멜팅 레몬 구미</p><span class="tag">출시 준비 중</span></article>
       <article class="card rv"><div class="ph"><img src="images/line-aqua2.png" alt="아쿠아 레몬 파우치" loading="lazy"></div><h3>Aqua Lemon</h3><p>워터 파우더</p><span class="tag">출시 준비 중</span></article>
     </div>
@@ -1162,7 +1168,7 @@ const sunR=()=>{if(reduce)return;const r=sun.getBoundingClientRect(),p=Math.min(
   sst.style.setProperty('--tn','.5');
 };
 addEventListener('scroll',()=>requestAnimationFrame(sunR),{passive:true});addEventListener('resize',sunR);sunR();
-new IntersectionObserver(es=>es.forEach(x=>{x.isIntersecting?sv.play().catch(()=>{}):sv.pause()})).observe(sun);
+new IntersectionObserver(es=>es.forEach(x=>{sv&&(x.isIntersecting?sv.play().catch(()=>{}):sv.pause())})).observe(sun);
 const nav=document.getElementById('nav');
 const onS=()=>nav.classList.toggle('solid',scrollY>innerHeight*.5);
 addEventListener('scroll',onS,{passive:true});onS();
