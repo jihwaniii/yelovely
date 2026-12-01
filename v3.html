@@ -679,6 +679,28 @@ html.menu-open{overflow:hidden}
 .t-pro .t-venn i{background:rgba(255,234,128,.5)}
 .t-pro .t-venn i:nth-child(2){background:rgba(240,188,210,.45)}
 .t-pro .t-venn i:nth-child(3){background:rgba(80,112,61,.16)}
+
+/* 1201c: 카드 4장 · 호버 빛 · 혜택 03 밝기 */
+.b3{grid-column:span 2;display:grid;grid-template-columns:auto 1fr;grid-template-rows:1fr auto auto;column-gap:clamp(20px,2.4vw,40px);align-items:end}
+.b3 .big{grid-row:1 / 4;align-self:end;margin:0}
+.b3 h3,.b3 p{grid-column:2}
+@media(max-width:1000px){.b3{grid-column:span 2}}
+@media(max-width:640px){.b3{display:flex}}
+.bx.in:hover,.b3.in:hover,.rew li:hover{transform:none!important;box-shadow:none!important}
+.bx::after,.rew li::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(253,249,238,.55) 50%,transparent 65%);translate:-130% 0}
+@media(hover:hover){
+  .bx:hover::after,.rew li:hover::after{translate:130% 0;transition:translate 1s var(--ease)}
+  .bx:hover img{transform:translateY(-12px) rotate(-8deg) scale(1.06)}
+  .bx:hover .stk{animation:stkW .7s ease}
+  .bx:hover h3{translate:0 -4px}
+}
+.bx h3{transition:translate .5s var(--ease)}
+@keyframes stkW{30%{rotate:-6deg}60%{rotate:10deg}}
+.b3 .big{transition:color .5s var(--ease)}
+@media(hover:hover){.b3:hover .big{color:var(--pink)}}
+.rew .rw3{background:linear-gradient(160deg,rgba(80,112,61,.5) 0%,rgba(80,112,61,.24) 55%,rgba(253,249,238,.6) 100%);color:var(--ch)}
+.rew .rw3 .cap,.rew .rw3 p{color:var(--ch2)}
+.rew .rw3 .rw-n{color:rgba(253,249,238,.55)}
 </style>
 </head>
 <body>
@@ -763,14 +785,13 @@ html.menu-open{overflow:hidden}
   <div class="wrap">
     <div class="why-head">
       <p class="cap rv">Why Day Olle</p>
-      <h2 class="h2 rv">하루 한 포에 담은<br><span class="mdr">five</span> 가지 기분</h2>
+      <h2 class="h2 rv">하루 한 포에 담은<br><span class="mdr">four</span> 가지 기분</h2>
     </div>
     <ul class="bento">
       <li class="bx b1 rv"><span class="stk">Crete</span><img src="images/softgel.png" alt="" aria-hidden="true"><small>01</small><h3>크레타의 올리브오일,<br>한 방울까지 그대로</h3><p>그리스 크레타섬 헤라클리온 한 곳에서 온<br class="bd"> 유기농 엑스트라버진 올리브오일을 캡슐에 담았어요.</p></li>
-      <li class="bx b2 rv"><small>02</small><h3>나를 챙기는 하루,<br>여기서부터</h3><p>통 다섯 개 대신 한 포.</p></li>
-      <li class="bx b3 rv"><small>03</small><b class="big"><span data-count="10">10</span><i>sec</i></b><h3>애쓰지 않아도<br>산뜻한 아침</h3><p>찢고, 두 알, 물 한 모금.</p></li>
-      <li class="bx b4 rv"><span class="stk pk">Lemon</span><img src="images/tablet.png" alt="" aria-hidden="true"><small>04</small><h3>레몬처럼<br>상큼한 하루</h3><p>레몬과즙분말을 담은 정제 한 알.</p></li>
-      <li class="bx b5 rv"><small>05</small><h3>나를 위한 아침엔,<br>고르고 고른 것만</h3><p>원료의 산지와 규격 서류까지 보여드려요.</p><a href="#papers">서류 보기 →</a></li>
+      <li class="bx b3 rv"><small>02</small><b class="big"><span data-count="10">10</span><i>sec</i></b><h3>애쓰지 않아도<br>산뜻한 아침</h3><p>찢고, 두 알, 물 한 모금.</p></li>
+      <li class="bx b4 rv"><span class="stk pk">Lemon</span><img src="images/tablet.png" alt="" aria-hidden="true"><small>03</small><h3>레몬처럼<br>상큼한 하루</h3><p>레몬과즙분말을 담은 정제 한 알.</p></li>
+      <li class="bx b5 rv"><small>04</small><h3>나를 위한 아침엔,<br>고르고 고른 것만</h3><p>원료의 산지와 규격 서류까지 보여드려요.</p><a href="#papers">서류 보기 →</a></li>
     </ul>
     <p class="why-hint" aria-hidden="true">SWIPE →</p>
   </div>
