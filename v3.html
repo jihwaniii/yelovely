@@ -21,6 +21,7 @@
 @font-face{font-family:'FreesentationKR';src:url('fonts/Freesentation-8ExtraBold.kr.woff2') format('woff2');font-weight:800;font-display:swap;unicode-range:U+AC00-D7A3,U+3131-318E,U+1100-11FF,U+A960-A97F,U+D7B0-D7FF}
 @font-face{font-family:'FreesentationNum';src:url('fonts/Freesentation-3Light.num.woff2') format('woff2');font-weight:300;font-display:swap}
 @font-face{font-family:'Beth Ellen';src:url('fonts/BethEllen.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'Momo Signature';src:url('fonts/MomoSignature.woff2') format('woff2');font-display:swap}
 @font-face{font-family:'MICE';src:url('fonts/MICEMyungjo.woff2') format('woff2');font-weight:400;font-display:swap}
 
 :root{--y:#FFF08F;--sage:#5E8052;--sage-l:#D5DEC8;--pink:#F2CFDB;--iv:#FBF8F1;--ch:#3E3D37;--ch2:rgba(62,61,55,.68);--ln:rgba(62,61,55,.2);--g:clamp(20px,4.4vw,72px);--ease:cubic-bezier(.2,.7,.2,1)}
@@ -814,6 +815,16 @@ input,input::placeholder,textarea,textarea::placeholder{font-family:'Pretendard'
 
 /* 1201m: 영상 위 영문 필기체 */
 .bleed-word{font-family:'Beth Ellen',cursive!important;font-weight:400!important;letter-spacing:0!important;font-size:min(19vw,32vh)!important;line-height:1.05!important;color:#FBF8F1;rotate:-4deg;text-shadow:0 6px 40px rgba(62,61,55,.25)}
+
+/* 1203a: 메인·중간 영문 Momo Signature */
+.in-h,.why-q .mdr,.why-head .h2 .mdr,.stmt p.cap,.ed-t b i{font-family:'Momo Signature',cursive!important;font-weight:400!important;font-style:normal}
+.in-h{font-size:clamp(40px,4.3vw,84px);letter-spacing:0;line-height:1.15;white-space:nowrap}.in-h span:nth-child(2) em{padding-left:.6em}
+.in-h span{padding-bottom:.15em}
+.why-head .h2 .mdr{font-size:1em;margin-right:.25em}
+.why-q .mdr{font-size:1.05em}
+.stmt p.cap{font-size:clamp(28px,2.8vw,44px);letter-spacing:0}
+.ed-t b i{font-size:.24em}
+@media(max-width:860px){.in-h{font-size:9.4vw}}
 </style>
 </head>
 <body>
