@@ -948,6 +948,29 @@ input,input::placeholder,textarea,textarea::placeholder{font-family:'Pretendard'
 @media(max-width:860px){.spec>div:nth-child(3)::before{display:none}}
 
 .spec>div:nth-child(1),.spec>div:nth-child(2),.spec>div:nth-child(3),.spec>div:nth-child(4){background:transparent!important}
+
+/* 1203j: 작은 본문 글씨 키우기 (각주·출처 제외) */
+main p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue),section p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue){font-size:max(16.5px,1em)}
+.rv p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue),.card p,.doc p,.pill p,.rw1 p,.rw2 p,.rw3 p,.claim p,.gr-head p,.me p,.cmp-only p,.ed p,.s-ph span,p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue){font-size:16.5px!important;line-height:1.75}
+.lead,p.lead,.in-sub,.pills-head p{font-size:clamp(17.5px,1.3vw,19.5px)!important}
+.rg-t em{font-size:16px!important}
+.cap,span.cap{font-size:13.5px!important}
+.ed-k{font-size:12px!important}
+.rg-k{font-size:12.5px!important}
+.rg-x{font-size:15px!important}.rg-s{font-size:13.5px!important}
+.tags li{font-size:14.5px!important}
+dd,dt{font-size:16.5px!important}
+.tick-t span{font-size:14px!important}
+.claim small,.card .tag,.gr-badge,.in-badge{font-size:13.5px!important}
+figcaption{font-size:13px!important}
+.f-nav a{font-size:16.5px!important}
+.btn{font-size:15.5px!important}
+.cmp .k,.cmp .me,.cmp .t{font-size:16.5px!important}.cmp .hd{font-size:13.5px!important}
+.ole-stat span,.med-big span,.chips span{font-size:15px!important}
+.t-lb{font-size:13px!important}
+summary{font-size:17.5px!important}
+.ed a{font-size:14.5px!important;padding:10px 18px!important}
+.ed h3{font-size:clamp(20px,1.5vw,23px)!important}
 </style>
 </head>
 <body>
