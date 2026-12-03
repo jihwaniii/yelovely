@@ -840,6 +840,39 @@ input,input::placeholder,textarea,textarea::placeholder{font-family:'Pretendard'
 .ed-v.ed-photo img{width:100%!important;height:100%;object-fit:cover;filter:none}
 .ed-v.ed-photo::before{display:none}
 .box-ph{aspect-ratio:4/5}
+
+/* 1203f: four 가지 기분 — 산뜻한 파스텔 카드 */
+.why-head{align-items:flex-end;margin-bottom:clamp(28px,3.4vw,48px)}
+.why-head .h2{font-size:clamp(34px,3.6vw,58px)!important;line-height:1.18}
+.why-q{border-bottom:0!important;padding:10px 20px 12px!important;border-radius:999px;background:rgba(255,255,255,.7);box-shadow:inset 0 0 0 1px var(--ln);font-size:clamp(17px,1.4vw,22px)!important;color:var(--ch2)!important}
+.why-q .mdr{font-size:1.35em!important;color:var(--sage)}
+.ed{border-top:0!important;gap:14px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.ed li{border:0!important;border-radius:30px;padding:22px 22px 26px!important;overflow:hidden;isolation:isolate;transition:transform .7s var(--ease)}
+.ed li:nth-child(1){background:linear-gradient(165deg,#E3EBD8 0%,#F3F5EC 70%)}
+.ed li:nth-child(2){background:linear-gradient(165deg,#FFF08F 0%,#FFF7C9 75%)}
+.ed li:nth-child(3){background:linear-gradient(165deg,#F8DCE6 0%,#FBF0F2 75%)}
+.ed li:nth-child(4){background:linear-gradient(165deg,#F4EDDC 0%,#FBF8F1 75%)}
+.ed-n{position:static;font-size:30px!important;line-height:1!important;color:var(--sage)!important}
+.ed-k{top:24px!important;right:22px!important;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.65);font-size:10.5px!important;letter-spacing:.16em!important;color:var(--ch)!important}
+.ed-v{margin:20px 0 22px!important;aspect-ratio:1!important;border-radius:22px;background:transparent!important}
+.ed-v::before{content:""!important;display:block!important;position:absolute;inset:14% 14%;height:auto!important;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.95),rgba(255,255,255,0) 70%)!important;transition:transform 1s var(--ease)!important}
+.ed-v img{width:58%!important;filter:drop-shadow(0 18px 22px rgba(62,61,55,.16))!important}
+.ed-t{background:transparent!important}
+.ed-t b{color:var(--ch)}
+.ed-v.ed-photo::before{display:none!important}
+.ed-v.ed-photo img{width:100%!important;height:100%!important;object-fit:cover;border-radius:22px;filter:none!important}
+.ed h3{font-size:clamp(18px,1.35vw,21px)!important;font-weight:600;letter-spacing:-.035em;line-height:1.38}
+.ed p{font-size:13.5px!important;margin-top:8px!important}
+.ed a{border-bottom:0!important;margin-top:14px!important;padding:8px 14px!important;border-radius:999px;background:var(--ch);color:var(--iv)!important;font-size:12.5px!important}
+@media(hover:hover){
+  .ed li:hover{transform:translateY(-6px)}
+  .ed li:hover .ed-v img{transform:translateY(-10px) rotate(-6deg) scale(1.06)}
+  .ed li:hover .ed-v::before{transform:scale(1.15)}
+  .ed li:hover .ed-v.ed-photo img{transform:scale(1.05)}
+  .ed li:hover .ed-v::before{height:auto!important}
+}
+@media(max-width:1000px){.ed{grid-template-columns:1fr 1fr}.ed li{border-bottom:0!important}}
+@media(max-width:640px){.ed{gap:12px}.ed li{flex:0 0 76vw;margin-left:0}.ed li:first-child{margin-left:var(--g)!important}}
 </style>
 </head>
 <body>
