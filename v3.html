@@ -950,8 +950,6 @@ input,input::placeholder,textarea,textarea::placeholder{font-family:'Pretendard'
 .spec>div:nth-child(1),.spec>div:nth-child(2),.spec>div:nth-child(3),.spec>div:nth-child(4){background:transparent!important}
 
 /* 1203j: 작은 본문 글씨 키우기 (각주·출처 제외) */
-main p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue),section p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue){font-size:max(16.5px,1em)}
-.rv p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue),.card p,.doc p,.pill p,.rw1 p,.rw2 p,.rw3 p,.claim p,.gr-head p,.me p,.cmp-only p,.ed p,.s-ph span,p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue){font-size:16.5px!important;line-height:1.75}
 .lead,p.lead,.in-sub,.pills-head p{font-size:clamp(17.5px,1.3vw,19.5px)!important}
 .rg-t em{font-size:16px!important}
 .cap,span.cap{font-size:13.5px!important}
@@ -971,6 +969,10 @@ figcaption{font-size:13px!important}
 summary{font-size:17.5px!important}
 .ed a{font-size:14.5px!important;padding:10px 18px!important}
 .ed h3{font-size:clamp(20px,1.5vw,23px)!important}
+
+/* 1203k: 작은 문장만 키우기 (큰 문장은 원래 크기) */
+details p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue),.card p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue),.claim p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue),.cmp-only p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue),.doc p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue),.facts p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue),.gr-head p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue),.me p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue),.pill p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue),.rw1 p,.rw2 p,.rw3 p,.rv:not(.ans) > p:not(.q):not(.lead):not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue),div:not([class]) > p:not(.note):not(.s-note):not(.t-src):not(.legal):not(.grades-n):not(.bleed-foot):not(.why-hint):not(.in-cue),.ed p,.chips{font-size:16.5px!important;line-height:1.75}
+.stmt p.cap{font-size:clamp(30px,3vw,46px)!important}
 </style>
 </head>
 <body>
