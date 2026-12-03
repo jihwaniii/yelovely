@@ -881,6 +881,26 @@ input,input::placeholder,textarea,textarea::placeholder{font-family:'Pretendard'
 .ed li:nth-child(2) .ed-n{color:#D9B92E!important}
 .ed li:nth-child(3) .ed-n{color:#DB8FAB!important}
 .ed li:nth-child(4) .ed-n{color:#C9A96A!important}
+
+/* 1203h: 기분 카드 04색 통일 + 구성안 재디자인 */
+.ed li:nth-child(n){background:linear-gradient(165deg,#F4EDDC 0%,#FBF8F1 75%)!important}
+.ed li:nth-child(n) .ed-n{color:#C9A96A!important}
+#plan.grades{border:0!important;gap:16px!important;background:transparent!important;margin-top:28px!important}
+#plan article{border:0!important;border-radius:30px;padding:clamp(26px,2.8vw,38px)!important;box-shadow:none!important;background:linear-gradient(165deg,#F4EDDC 0%,#FBF8F1 80%)!important}
+#plan article.me{background:linear-gradient(165deg,#FFF08F 0%,#FFF7C9 80%)!important}
+#plan article:nth-child(3){background:linear-gradient(165deg,#F8DCE6 0%,#FBF0F2 80%)!important}
+#plan .gr-badge.mute{border:0!important;background:rgba(255,255,255,.75);color:var(--ch)}
+#plan .cap{letter-spacing:.02em!important;font-weight:500}
+#plan h4{font-weight:600}
+#plan b{font-weight:600;letter-spacing:-.05em}
+#plan .pd{grid-template-columns:repeat(14,minmax(0,1fr))!important;gap:3px!important;width:100%!important;max-width:320px;margin-top:26px!important}
+#plan .pd i{width:auto!important;height:7px!important;border-radius:99px!important;background:rgba(62,61,55,.1)!important;transform:scaleX(.2)!important;transform-origin:left;transition:transform .5s var(--ease) calc(var(--i)*25ms),background .5s!important}
+#plan.in .pd i{transform:none!important;background:#E9C94A!important}
+#plan.in .me .pd i{background:var(--ch)!important}
+#plan.in .pd.b i{background:#E3A6BD!important}
+#plan .pdw{flex-direction:column;gap:6px!important}
+#plan .pd-cap{margin-top:12px!important}
+.grades-n{margin-top:18px!important}
 </style>
 </head>
 <body>
