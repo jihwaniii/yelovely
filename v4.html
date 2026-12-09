@@ -1182,6 +1182,50 @@ footer img,footer svg{filter:none}
 
 .pills>.pill:last-child{border-right:0!important}
 .tl>li{border-top-color:rgba(62,61,55,.22)!important}
+/* ===== v4 1209b: 레퍼런스 무드 — 밝은 뉴트럴 바탕 · 화이트 카드 · 떠 있는 유리 칩 · 옐로 포인트 ===== */
+html{background:#F3F2EE}
+.aura{background:radial-gradient(90% 60% at 80% -10%,rgba(255,240,143,.35),rgba(255,240,143,0) 60%),#F3F2EE!important}
+.aura .a1{opacity:.32}.aura .a2{opacity:.22}.aura .a3,.aura .a4{display:none}
+.aura .cur-glow{display:none}
+.aura::after{opacity:.1}
+.h2{font-weight:500!important;letter-spacing:-.035em}
+/* 섹션 판: 흰 컨테이너 + 노란 포인트 판 */
+.pills-sec::before,.org-sec::before{background:rgba(255,255,255,.72)!important;box-shadow:none!important}
+.hero::before,.fy-sec::before,.open::before,footer::before{background:linear-gradient(160deg,#FFF08F 0%,rgba(255,240,143,.78) 100%)!important;box-shadow:none!important}
+.pnl{background:#FFFFFF!important;box-shadow:0 30px 70px -50px rgba(62,61,55,.25)!important}
+/* 버튼: 옐로 알약(메인) · 반투명(보조) */
+.btn:not(.ghost){background:#FFF08F!important;color:var(--ch)!important;box-shadow:none!important}
+.btn:not(.ghost):hover{background:var(--ch)!important;color:#FBF8F1!important}
+.nav .btn:not(.ghost),.fcta{background:var(--ch)!important;color:#FBF8F1!important}
+.nav .btn:not(.ghost):hover{background:#FFF08F!important;color:var(--ch)!important}
+.hero .btn:not(.ghost),.open .btn:not(.ghost),.fy-sec .btn:not(.ghost),footer .btn{background:var(--ch)!important;color:#FBF8F1!important}
+/* 사진: 큰 라운드 + 떠 있는 유리 칩 */
+.mosaic{gap:12px!important;padding-inline:clamp(10px,1.4vw,22px)}
+.mosaic figure{border-radius:28px!important;position:relative}
+.mosaic figcaption{top:18px!important;left:18px!important;bottom:auto!important;padding:8px 14px!important;border-radius:999px;background:rgba(255,255,255,.42);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.6);color:var(--ch)!important;font-size:12px!important;letter-spacing:.04em!important}
+.mosaic b{font-weight:300!important;letter-spacing:-.04em!important}
+.mosaic figure::after{content:"↗";position:absolute;top:16px;right:16px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-size:16px;color:var(--ch);background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.7)}
+.t-lb{display:inline-block;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.7);color:var(--ch)!important}
+.story .s-ph,.tile{border-radius:28px!important;box-shadow:none!important}
+.in-ph{border-radius:28px!important;position:relative}
+.in-ph figcaption{background:rgba(255,255,255,.55)!important;border-radius:20px!important;border:1px solid rgba(255,255,255,.75)}
+.in-ph .chip{position:absolute;z-index:2;padding:9px 16px;border-radius:999px;font-size:13px;font-weight:500;color:var(--ch);background:rgba(255,255,255,.45);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.7);animation:chipf 6s ease-in-out infinite}
+.in-ph .chip.c1{top:9%;left:7%}
+.in-ph .chip.c2{top:20%;right:7%;animation-delay:-3s}
+@keyframes chipf{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+/* 라인업: 회색 프레임 안 흰 카드 + 화살표 원 */
+.card{background:rgba(255,255,255,.55)!important;border-radius:26px!important;padding:10px 10px 20px!important;border:1px solid rgba(255,255,255,.8)!important}
+.card .ph{background:#FFFFFF!important;border-radius:20px!important;position:relative}
+.card .ph::after{content:"↗";position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:15px;color:var(--ch);background:#F3F2EE}
+.card h3,.card p,.card .tag{margin-left:10px!important;margin-right:10px!important}
+.card .tag{border-radius:999px}
+.card .tag.on{background:#FFF08F!important}
+/* 이유 카드·혜택 카드도 흰 판 */
+.ed li,.rew li,.grades article,#plan article,.faq details,.cmp{border-radius:24px!important}
+.ed li:not(:nth-child(2)),.grades article:not(.me),#plan article:not(.me),.faq details{background:rgba(255,255,255,.7)!important}
+@media(prefers-reduced-motion:reduce){.in-ph .chip{animation:none}}
+@media(max-width:760px){.mosaic{gap:8px!important}.in-ph .chip{font-size:11.5px;padding:7px 12px}}
+
 </style>
 </head>
 <body>
@@ -1223,7 +1267,7 @@ footer img,footer svg{filter:none}
     <p class="in-sub">레몬, 비타민C, 엑스트라버진 올리브오일, 유산균, 엽산.<br>다섯 가지를 하루 한 포, 두 알에 담았어요.</p>
     <div class="in-cta"><a class="btn" href="#news">와디즈 오픈 알림 받기</a><span class="in-badge">2027.02 Wadiz Open</span></div>
   </div>
-  <figure class="in-ph"><img src="images/la-intro.jpg" alt="창가에 놓인 열린 레몬 아우라 상자와 닫힌 상자, 반투명 파우치" fetchpriority="high"><figcaption><b>14</b>pouches<br>one box</figcaption></figure>
+  <figure class="in-ph"><img src="images/la-intro.jpg" alt="창가에 놓인 열린 레몬 아우라 상자와 닫힌 상자, 반투명 파우치" fetchpriority="high"><span class="chip c1" aria-hidden="true">Lemon tablet</span><span class="chip c2" aria-hidden="true">Olive oil softgel</span><figcaption><b>14</b>pouches<br>one box</figcaption></figure>
   <p class="in-cue" aria-hidden="true">Scroll<i></i></p>
 </section>
 <section class="hero" id="hero">
