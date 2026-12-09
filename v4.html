@@ -1293,6 +1293,12 @@ mark,mark.pk{padding:0 .22em .04em!important;margin:0 -.14em}
 .cmp .me{background:rgba(246,244,238,.55)!important;border-left-color:rgba(62,61,55,.07)!important;border-right-color:rgba(62,61,55,.07)!important;border-bottom-color:rgba(62,61,55,.06)!important}
 .cmp .hd.me{border-top-color:rgba(62,61,55,.07)!important}
 .cmp>.me:last-child{border-bottom-color:rgba(62,61,55,.07)!important}
+/* ===== v4 1209f: 링 — 옅은 그라데이션 ===== */
+.rg-a path{stroke:rgba(62,61,55,.05)!important;stroke-width:13!important}
+.rg-a path.on{stroke:url(#rgGa)!important}
+.rg-b path{stroke:rgba(62,61,55,.04)!important;stroke-width:10!important}
+.rg-b path.on{stroke:url(#rgGb)!important}
+.rg-sun{fill:#FFFFFF!important;filter:drop-shadow(0 0 8px rgba(255,236,150,.9)) drop-shadow(0 2px 6px rgba(62,61,55,.15))!important}
 </style>
 </head>
 <body>
@@ -1595,7 +1601,7 @@ mark,mark.pk{padding:0 .22em .04em!important;margin:0 -.14em}
         <button class="rg-t" role="tab" aria-selected="false" data-n="28" data-b="28" data-l="2인 28일" data-s="나 한 상자, 너 한 상자"><span class="rg-k">Together</span><b>2인 28일</b><em>언니, 친구와 각자 한 상자씩. 함께 찢는 아침.</em></button>
       </div>
       <div class="rg-stage" aria-live="polite">
-        <svg viewBox="0 0 400 400" aria-hidden="true"><g class="rg-a"></g><g class="rg-b"></g><circle class="rg-sun" r="9" cx="200" cy="22"/></svg>
+        <svg viewBox="0 0 400 400" aria-hidden="true"><defs><linearGradient id="rgGa" x1="40" y1="20" x2="360" y2="380" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFF4B8"/><stop offset=".55" stop-color="#FCE7A6"/><stop offset="1" stop-color="#F6E8DC"/></linearGradient><linearGradient id="rgGb" x1="360" y1="40" x2="40" y2="360" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F9E3EA"/><stop offset=".6" stop-color="#F3D9E2"/><stop offset="1" stop-color="#F7EEE6"/></linearGradient></defs><g class="rg-a"></g><g class="rg-b"></g><circle class="rg-sun" r="9" cx="200" cy="22"/></svg>
         <div class="rg-c"><span class="rg-s">2주</span><b><span class="rg-num">14</span><small>포</small></b><span class="rg-x">하루 한 포씩 채워지는 아침</span></div>
       </div>
     </div>
