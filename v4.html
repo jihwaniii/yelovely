@@ -1304,6 +1304,13 @@ mark,mark.pk{padding:0 .22em .04em!important;margin:0 -.14em}
 .cur::after{content:"";position:absolute;left:50%;top:50%;width:4px;height:4px;margin:-2px 0 0 -2px;border-radius:50%;background:var(--ch);transition:opacity .25s}
 .cur.big,.cur.alt.big{background:rgba(255,255,255,.3)!important;border-color:rgba(62,61,55,.45)}
 .cur.big::after{opacity:0}
+/* ===== v4 1209h: 커서 원톤 — 기본 노랑, 노란 배경 위에선 차콜 ===== */
+.cur,.cur.alt{border:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none!important}
+.cur::after{display:none!important}
+.cur{background:#FFF08F!important}
+.cur.big{background:rgba(255,240,143,.65)!important}
+.cur.alt{background:var(--ch)!important}
+.cur.alt.big{background:rgba(62,61,55,.35)!important}
 </style>
 </head>
 <body>
@@ -1776,6 +1783,12 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){show(c
     var sy=scrollY;blobs.forEach(function(b,i){b.style.translate='0 '+(-sy*(.04+i*.025))+'px'});
     requestAnimationFrame(loop)})();
 })();
+</script>
+<script>
+/* v4: 노란 판 위에서는 커서를 차콜로 */
+(function(){var c=document.querySelector('.cur');if(!c)return;
+var Y='.hero,.open,.fy-sec,footer,.mmenu,.rew .rw1,.ed li:nth-child(2),.grades article.me,#plan article.me,.rg-t.on,.card .tag.on,.btn:not(.ghost)';
+addEventListener('pointermove',function(e){var t=e.target;c.classList.toggle('alt',!!(t&&t.closest&&t.closest(Y)))},{passive:true});})();
 </script>
 </body>
 </html>
