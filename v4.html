@@ -1299,6 +1299,11 @@ mark,mark.pk{padding:0 .22em .04em!important;margin:0 -.14em}
 .rg-b path{stroke:rgba(62,61,55,.04)!important;stroke-width:10!important}
 .rg-b path.on{stroke:url(#rgGb)!important}
 .rg-sun{fill:#FFFFFF!important;filter:drop-shadow(0 0 8px rgba(255,236,150,.9)) drop-shadow(0 2px 6px rgba(62,61,55,.15))!important}
+/* ===== v4 1209g: 커서 — 어느 배경에서도 보이는 유리 점 ===== */
+.cur,.cur.alt{background:rgba(255,255,255,.4)!important;border:1.5px solid rgba(62,61,55,.7);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 2px 8px rgba(62,61,55,.18)}
+.cur::after{content:"";position:absolute;left:50%;top:50%;width:4px;height:4px;margin:-2px 0 0 -2px;border-radius:50%;background:var(--ch);transition:opacity .25s}
+.cur.big,.cur.alt.big{background:rgba(255,255,255,.3)!important;border-color:rgba(62,61,55,.45)}
+.cur.big::after{opacity:0}
 </style>
 </head>
 <body>
