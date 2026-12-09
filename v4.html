@@ -1143,6 +1143,45 @@ footer img,footer svg{filter:none}
   .nav.solid{border-radius:22px}
 }
 
+/* ===== v4 1209a: 무광(매트) 반투명 정리 · 라인 축소 ===== */
+:root{--glass-shadow:0 22px 50px -36px rgba(62,61,55,.2);--glass-line:rgba(255,255,255,.42);--glass-blur:blur(26px) saturate(105%)}
+/* 1. Why 제목 배경 제거 */
+.why-q{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:none!important;box-shadow:none!important}
+/* 2. 테두리 버튼(자주 묻는 질문 등): 굵은 선 대신 무광 반투명 */
+.btn.ghost{box-shadow:none!important;border:0!important;background:rgba(255,255,255,.5)!important;-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur)}
+.btn.ghost:hover{background:rgba(255,255,255,.78)!important;color:var(--ch)!important}
+.fcta{border:0!important}
+/* 3·4. 라인업·서류: 카드 틀 없이 원래처럼 심플하게 */
+.card,.doc{background:none!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;overflow:visible!important;border-radius:0!important;transform:none!important}
+.card .ph{background:rgba(255,255,255,.45)!important;box-shadow:none!important;border-radius:18px!important}
+.doc img{border:0!important;border-radius:14px;background:rgba(255,255,255,.6)!important}
+/* 5·7·9·10. 불필요한 가로 라인 삭제 */
+.gr-head,.story,.facts,.q,.stages,.fy,.dl,.pills{border-top:0!important;border-bottom:0!important}
+.stages>li,.fy>li,ol>li{border-bottom:0!important}
+.pains li{border-bottom:0!important}
+.pains::before,.ole-stat::before{display:none!important}
+.dl>div{border-bottom-color:rgba(62,61,55,.1)!important}
+.cmp .k,.cmp .t,.cmp .me,.cmp .hd{border-bottom-color:rgba(62,61,55,.1)!important}
+.claim{border:0!important;background:rgba(255,255,255,.5);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur)}
+/* 6. 네모 형광펜 효과 제거 */
+.pains li span::after{display:none!important}
+.pains li:hover{background:none!important}
+/* 8. 레몬정·캡슐: 세로 구분선만 */
+.pills>.pill{border-right:1px solid rgba(62,61,55,.18)!important}
+/* 11. 호버 광택 금지 — 무광 */
+.pnl::after,.ed li::after,.rew li::after,.grades article::after,#plan article::after,.card::after,.doc::after,.bx::after,.ans::after,.plan .me::after{display:none!important;content:none!important}
+.ed li:hover,.rew li:hover,#plan article:hover,.grades article:hover{border-color:var(--glass-line)!important}
+.pnl,.ed li,.rew li,.grades article,#plan article,.faq details,.cmp,.org-pnl,.rg-t,.nav.solid,.in-ph figcaption{border-color:var(--glass-line)!important}
+.pnl,.ed li,.rew li,.grades article,#plan article,.faq details,.cmp,.org-pnl{background:rgba(255,255,255,.42)!important}
+.ed li:nth-child(2),.rew .rw1,.grades article.me,#plan article.me{background:rgba(255,240,143,.62)!important}
+.rew .rw2,#plan article:nth-child(3),.ed li:nth-child(3){background:rgba(248,224,232,.5)!important}
+.rew .rw3{background:rgba(227,235,216,.55)!important}
+.story .s-ph,.tile,.in-ph,.mosaic figure{box-shadow:0 22px 50px -36px rgba(62,61,55,.22)!important}
+.hero::before,.fy-sec::before,.open::before,footer::before{background:rgba(255,240,143,.62)!important}
+.pills-sec::before,.org-sec::before{background:rgba(255,255,255,.38)!important}
+
+.pills>.pill:last-child{border-right:0!important}
+.tl>li{border-top-color:rgba(62,61,55,.22)!important}
 </style>
 </head>
 <body>
