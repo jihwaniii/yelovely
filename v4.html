@@ -1226,6 +1226,43 @@ html{background:#F3F2EE}
 @media(prefers-reduced-motion:reduce){.in-ph .chip{animation:none}}
 @media(max-width:760px){.mosaic{gap:8px!important}.in-ph .chip{font-size:11.5px;padding:7px 12px}}
 
+/* ===== v4 1209c ===== */
+/* 1. 떠 있는 칩: 왼쪽 매트 파우치 주변으로 */
+.in-ph .chip.c1{top:44%!important;left:5%!important;right:auto!important}
+.in-ph .chip.c2{top:51%!important;left:17%!important;right:auto!important}
+/* 2. 의미 없는 화살표 제거 */
+.mosaic figure::after,.card .ph::after{display:none!important;content:none!important}
+/* 3. Why·카드 번호: 녹색·황토 대신 차콜로 정돈 */
+.why-q .mdr{color:var(--ch)!important}
+.ed li:nth-child(n) .ed-n{color:rgba(62,61,55,.38)!important}
+.ed li:nth-child(2) .ed-n{color:var(--ch)!important}
+/* 4. 아침 공복 목록: 노란 번호 배지 + 행 구분선 + 노란 밑줄 */
+.pains li{padding:22px 4px!important;border-bottom:1px solid rgba(62,61,55,.12)!important;align-items:center;gap:18px!important}
+.pains li:first-child{border-top:1px solid rgba(62,61,55,.12)}
+.pains li:hover{padding-left:4px!important}
+.pains li i{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;padding:0!important;background:#FFF08F;color:var(--ch)!important;font-size:12px!important}
+.pains li span{background:linear-gradient(#F2C230,#F2C230) left calc(100% - 1px)/0 2px no-repeat;padding-bottom:3px;transition:background-size .9s var(--ease) .3s}
+.pains li.in span{background-size:100% 2px}
+/* 5·6. 겹겹 둥근 판 제거 */
+.pills-sec::before,.org-sec::before{display:none!important}
+.pills-sec .cmp{background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+/* 7. 루틴 점: 더 크고 또렷하게 */
+.dots{gap:9px!important}
+.dots i{width:15px!important;height:15px!important;background:rgba(255,255,255,.9)!important;box-shadow:inset 0 0 0 1.5px rgba(62,61,55,.22)}
+.dots i.f{background:#F2C230!important;box-shadow:none}
+.dots i.p{background:#FFF08F!important;box-shadow:inset 0 0 0 2px #F2C230}
+/* 9. 원료 타일 안쪽 얇은 테두리 제거 */
+.s-ph.tile::before{display:none!important}
+/* 10. 타임라인: 분홍 점·진한 선 대신 노란 점 + 연한 선 / 사각 형광펜 → 얇은 밑줄 */
+.tl li{border-top:2px solid rgba(62,61,55,.12)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.tl li::before{top:-9px!important;width:16px!important;height:16px!important;background:#FFF08F!important;box-shadow:0 0 0 4px #F3F2EE!important}
+.tl li.on::before{background:#F2C230!important}
+mark,mark.pk{background:linear-gradient(#F2C230,#F2C230) left 92%/100% 3px no-repeat!important;padding-bottom:2px}
+
+.in-ph .chip.c1{top:33%!important;left:4%!important}
+.in-ph .chip.c2{top:40.5%!important;left:15%!important}
+.tl li::before{background:#F2C230!important}
+.tl li.on::before{background:#FFF08F!important;box-shadow:0 0 0 4px #F3F2EE,0 0 0 5.5px #F2C230!important}
 </style>
 </head>
 <body>
@@ -1453,7 +1490,7 @@ html{background:#F3F2EE}
       <figure class="org-ph rv"><img src="images/crete-tree.jpg" alt="크레타의 올리브 나무" loading="lazy"></figure>
       <div class="rv org-tx">
         <h2 class="h2">여러 나라를 섞지 않았어요.<br>그리스 크레타섬<br>헤라클리온, 한 곳.</h2>
-        <p class="lead" style="margin-top:20px">원료가 어디서 왔는지 한 곳으로 정확히 말할 수 있도록, 단일 산지의 유기농 엑스트라버진 올리브오일을 골랐어요.</p>
+        <p class="lead" style="margin-top:20px">원료가 어디서 왔는지 한 곳으로 정확히 말할 수 있도록,<br>단일 산지의 유기농 엑스트라버진 올리브오일을 골랐어요.</p>
         <dl class="dl">
           <div><dt>등급</dt><dd>Extra Virgin</dd></div>
           <div><dt>폴리페놀<small>원료 규격서 기준, 캡슐 1알 함량 아님</small></dt><dd>678 mg/kg</dd></div>
