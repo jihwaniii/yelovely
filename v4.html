@@ -1279,6 +1279,20 @@ mark,mark.pk{background:var(--chip-bg)!important;border:1px solid var(--chip-lin
 .dots i.f{background:rgba(62,61,55,.78)!important;box-shadow:none!important}
 .dots i.p{background:var(--chip-bg)!important;box-shadow:inset 0 0 0 2px rgba(62,61,55,.78)!important}
 mark,mark.pk{padding:0 .22em .04em!important;margin:0 -.14em}
+/* ===== v4 1209e ===== */
+/* 목록: 글자 밑줄 제거 → 행 구분선 하나만 */
+.pains li span{background:none!important;padding-bottom:0}
+/* 비교표 '옐러블리 한 포' 열: 노란 면 → 뒤에 번진 빛 + 무광 블러 유리 */
+.pills-sec .cmp{position:relative;isolation:isolate;overflow:visible!important}
+.pills-sec .cmp::before{content:"";position:absolute;z-index:-1;right:2%;top:8%;width:30%;height:84%;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(255,240,143,.95),rgba(255,240,143,.35) 60%,transparent),radial-gradient(closest-side at 70% 80%,rgba(242,207,219,.8),transparent);filter:blur(34px);pointer-events:none}
+.cmp .me{background:rgba(255,255,255,.42)!important;-webkit-backdrop-filter:blur(22px) saturate(105%);backdrop-filter:blur(22px) saturate(105%);
+  border-left:1px solid rgba(255,255,255,.9);border-right:1px solid rgba(255,255,255,.9);border-bottom-color:rgba(255,255,255,.75)!important;color:var(--ch)}
+.cmp .hd.me{border-radius:20px 20px 0 0;border-top:1px solid rgba(255,255,255,.9);color:var(--ch)!important;font-weight:600}
+.cmp>.me:last-child{border-radius:0 0 20px 20px;border-bottom:1px solid rgba(255,255,255,.9)!important;box-shadow:0 26px 40px -30px rgba(62,61,55,.25)}
+.cmp .me{background:rgba(246,244,238,.55)!important;border-left-color:rgba(62,61,55,.07)!important;border-right-color:rgba(62,61,55,.07)!important;border-bottom-color:rgba(62,61,55,.06)!important}
+.cmp .hd.me{border-top-color:rgba(62,61,55,.07)!important}
+.cmp>.me:last-child{border-bottom-color:rgba(62,61,55,.07)!important}
 </style>
 </head>
 <body>
