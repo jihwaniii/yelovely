@@ -1263,6 +1263,22 @@ mark,mark.pk{background:linear-gradient(#F2C230,#F2C230) left 92%/100% 3px no-re
 .in-ph .chip.c2{top:40.5%!important;left:15%!important}
 .tl li::before{background:#F2C230!important}
 .tl li.on::before{background:#FFF08F!important;box-shadow:0 0 0 4px #F3F2EE,0 0 0 5.5px #F2C230!important}
+/* ===== v4 1209d: 진한 노랑 → 칩과 같은 무광 유리 ===== */
+:root{--chip-bg:rgba(255,255,255,.55);--chip-line:rgba(255,255,255,.85);--chip-blur:blur(16px) saturate(110%);--chip-sh:0 8px 22px -12px rgba(62,61,55,.28)}
+/* 아침 공복 목록: 번호 = 유리 원, 밑줄 = 연한 차콜 실선 */
+.pains li i{background:var(--chip-bg)!important;border:1px solid var(--chip-line);-webkit-backdrop-filter:var(--chip-blur);backdrop-filter:var(--chip-blur);box-shadow:var(--chip-sh)}
+.pains li span{background-image:linear-gradient(rgba(62,61,55,.28),rgba(62,61,55,.28))!important;background-size:0 1px}
+.pains li.in span{background-size:100% 1px!important}
+/* 강조 단어: 형광펜 대신 유리 칩 */
+mark,mark.pk{background:var(--chip-bg)!important;border:1px solid var(--chip-line);border-radius:999px;padding:0 .28em .04em!important;-webkit-backdrop-filter:var(--chip-blur);backdrop-filter:var(--chip-blur);box-shadow:var(--chip-sh);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* 타임라인 점: 유리 구슬 + 가운데 차콜 점 */
+.tl li::before{width:22px!important;height:22px!important;top:-12px!important;background:radial-gradient(circle,var(--ch) 0 3.5px,transparent 4px),var(--chip-bg)!important;border:1px solid var(--chip-line);-webkit-backdrop-filter:var(--chip-blur);backdrop-filter:var(--chip-blur);box-shadow:var(--chip-sh)!important}
+.tl li.on::before{width:28px!important;height:28px!important;top:-15px!important;left:-3px!important;background:radial-gradient(circle,var(--ch) 0 5px,transparent 5.5px),var(--chip-bg)!important;box-shadow:var(--chip-sh)!important}
+/* 루틴 점: 지난 날 차콜, 오늘 유리+차콜 링, 남은 날 유리 */
+.dots i{background:var(--chip-bg)!important;box-shadow:inset 0 0 0 1px var(--chip-line),var(--chip-sh)!important}
+.dots i.f{background:rgba(62,61,55,.78)!important;box-shadow:none!important}
+.dots i.p{background:var(--chip-bg)!important;box-shadow:inset 0 0 0 2px rgba(62,61,55,.78)!important}
+mark,mark.pk{padding:0 .22em .04em!important;margin:0 -.14em}
 </style>
 </head>
 <body>
