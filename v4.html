@@ -1311,6 +1311,11 @@ mark,mark.pk{padding:0 .22em .04em!important;margin:0 -.14em}
 .cur.big{background:rgba(255,240,143,.65)!important}
 .cur.alt{background:var(--ch)!important}
 .cur.alt.big{background:rgba(62,61,55,.35)!important}
+/* ===== v4 1209i: 스크롤 진행선 제거 · 메뉴 호버 = 글자 확대 ===== */
+.nav-prog{display:none!important}
+.nav ul a:not(.btn)::after{display:none!important}
+.nav ul a:not(.btn){display:inline-block;transition:transform .35s var(--ease)}
+.nav ul a:not(.btn):hover{transform:scale(1.14)}
 </style>
 </head>
 <body>
