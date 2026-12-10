@@ -1521,6 +1521,56 @@ html.mo-js .mo-pin{display:block;position:sticky;top:0;height:100svh;min-height:
 #papers .note{margin-top:24px}
 @media(max-width:760px){.pgrid{grid-template-columns:1fr}.pgrid .ptabs{flex-direction:row;position:static;border-radius:999px;overflow-x:auto}.pgrid .pt{border-radius:999px;white-space:nowrap}}
 #papers{padding-bottom:clamp(48px,5vw,80px)!important}
+/* v5 1210c: 히어로 교체 · 올레샷 해답 · 라인업 가운데 · 모바일 정리 */
+.hero2{position:relative;padding:clamp(10px,1.4vw,22px);padding-top:clamp(70px,8vw,96px)}
+.hr-ph{margin:0;height:min(88svh,880px);min-height:520px;border-radius:clamp(24px,3vw,44px);overflow:hidden;position:relative}
+.hr-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform:scale(1.06);transition:transform 2.4s var(--ease)}
+.hero2.ready .hr-ph img{transform:scale(1)}
+.hr-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,rgba(255,248,214,0) 40%,rgba(255,240,170,.35) 75%,rgba(251,248,241,.55) 100%)}
+.hr-chips{position:absolute;top:calc(clamp(70px,8vw,96px) + clamp(22px,3vw,44px));right:calc(clamp(10px,1.4vw,22px) + clamp(22px,3vw,44px));list-style:none;margin:0;padding:0;display:flex;flex-direction:column;align-items:flex-end;gap:10px;z-index:2}
+.hr-chips li{padding:9px 18px;border-radius:999px;font-size:13px;font-weight:500;letter-spacing:.06em;color:var(--ch);background:var(--gl-bg);-webkit-backdrop-filter:var(--gl-blur);backdrop-filter:var(--gl-blur);border:1px solid var(--gl-edge);border-top-color:var(--gl-edge-hi);box-shadow:var(--gl-sh);animation:chipf 7s ease-in-out infinite}
+.hr-chips li:nth-child(2){animation-delay:-2.3s;margin-right:24px}.hr-chips li:nth-child(3){animation-delay:-4.6s}
+.hr-card{position:absolute;left:calc(clamp(10px,1.4vw,22px) + clamp(22px,3.4vw,56px));bottom:calc(clamp(10px,1.4vw,22px) + clamp(22px,3.4vw,56px));z-index:2;max-width:460px;padding:clamp(26px,2.6vw,38px);border-radius:28px;background:rgba(255,255,255,.5);-webkit-backdrop-filter:var(--gl-blur);backdrop-filter:var(--gl-blur);border:1px solid var(--gl-edge);border-top-color:var(--gl-edge-hi);border-left-color:var(--gl-edge-hi);box-shadow:var(--gl-sh);opacity:0;transform:translateY(22px);transition:opacity 1.2s var(--ease) .3s,transform 1.2s var(--ease) .3s}
+.hero2.ready .hr-card{opacity:1;transform:none}
+.hr-k{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ch2)}
+.hr-h{margin:12px 0 14px;font-size:clamp(34px,3.6vw,54px);font-weight:600;line-height:1.12;letter-spacing:-.045em;color:var(--ch)}
+.hr-card p{font-size:var(--fs-b);color:var(--ch2);margin-bottom:22px}
+.hr-card .btn{background:var(--ch)!important;color:#FBF8F1!important}
+.ans2{margin-top:22px;padding:24px 26px;border-radius:24px;background:rgba(255,240,143,.42);-webkit-backdrop-filter:var(--gl-blur);backdrop-filter:var(--gl-blur);border:1px solid var(--gl-edge);border-top-color:var(--gl-edge-hi);box-shadow:var(--gl-sh)}
+.ans2 p{font-size:var(--fs-m);font-weight:600;line-height:1.4;color:var(--ch)}
+.ans2 span{display:block;margin-top:10px;font-size:var(--fs-b);color:var(--ch2)}
+.lstrip .wrap{justify-content:center}
+.lstrip ul{justify-content:center}
+@media(max-width:760px){
+  .hero2{padding:8px;padding-top:76px}
+  .hr-ph{height:84svh;min-height:560px;border-radius:26px}
+  .hr-chips{top:92px;right:auto;left:22px;flex-direction:row;flex-wrap:wrap;align-items:flex-start;gap:6px;max-width:calc(100% - 44px)}
+  .hr-chips li{padding:7px 13px;font-size:11.5px;margin-right:0!important}
+  .hr-card{left:20px;right:20px;bottom:20px;max-width:none;padding:22px 22px 24px;border-radius:24px}
+  .hr-h{font-size:32px}
+  .hr-card p{font-size:15px;margin-bottom:16px}
+  .hr-card .btn{width:100%;justify-content:center}
+  .nums{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:420px}
+  .nums li{flex-direction:column;align-items:flex-start;gap:4px;padding:14px 16px;border-radius:20px}
+  .nums b{font-size:24px}
+  .nums em{font-size:12.5px}
+  .stmt p{font-size:20px!important;line-height:1.6}
+  .ans2{padding:20px}
+  .lstrip .wrap{flex-direction:column;gap:14px}
+  .lstrip ul{flex-direction:column;align-items:center}
+  .pgrid .pp-docs.two{grid-template-columns:1fr 1fr}
+  .days3 b{min-width:92px}
+  .plan-cta{padding:20px;flex-direction:column;align-items:stretch;text-align:left}
+  .plan-cta .btn{justify-content:center}
+  #oleshot .ole{gap:24px}
+}
+@media(max-width:760px){
+  .stmt p br{display:none}
+  .stmt p{font-size:19px!important;text-wrap:pretty}
+  .stmt mark{margin:0!important;padding:0 .2em!important}
+  .stmt .wrap{padding-inline:22px}
+}
+@media(max-width:760px){.stmt p.cap{font-size:25px!important;white-space:nowrap}}
 </style>
 </head>
 <body>
@@ -1562,15 +1612,16 @@ html.mo-js .mo-pin{display:block;position:sticky;top:0;height:100svh;min-height:
   <figure class="in-ph"><img src="images/la-intro.jpg" alt="창가에 놓인 열린 레몬 아우라 상자와 닫힌 상자, 반투명 파우치" fetchpriority="high"><span class="chip c1" aria-hidden="true">Lemon softgel</span><span class="chip c2" aria-hidden="true">Olive oil softgel</span><figcaption><b>14</b>pouches<br>one box</figcaption></figure>
   <p class="in-cue" aria-hidden="true">Scroll<i></i></p>
 </section>
-<section class="hero" id="hero">
-  <div></div>
-  <img class="hero-word" src="images/wordmark.svg" alt="" aria-hidden="true">
-  <div class="hero-ph"><img src="images/hero-oil-light.jpg" alt="빛을 받아 흐르는 올리브오일" fetchpriority="high"><p class="hero-ph-t"><span>One pouch</span><span>Two pills</span><span>Every morning</span></p></div>
-  <svg class="hero-lens" id="lens" viewBox="0 0 223.401 47.06" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="wmc"><path d="M3.305 47.06 L3.305 41.57 L8.739 41.57 C11.205 41.57 12.213 40.898 13.053 38.993 L13.725 37.536 L0 9.692 L6.778 9.692 L13.894 24.483 L16.639 31.15 L17.087 31.15 L19.72 24.427 L26.275 9.692 L32.942 9.692 L18.432 40.561 C16.135 45.547 12.997 47.06 7.283 47.06 Z"/><path d="M34.786 23.642 C34.786 14.958 40.725 9.132 49.801 9.132 C58.429 9.132 64.312 13.894 64.312 22.354 C64.312 23.362 64.255 24.146 64.087 24.987 L40.445 24.987 C40.669 30.365 43.303 33.222 49.745 33.222 C55.571 33.222 57.98 31.317 57.98 28.012 L57.98 27.564 L64.031 27.564 L64.031 28.068 C64.031 34.007 58.204 38.097 49.913 38.097 C40.781 38.097 34.786 32.942 34.786 23.642 Z M40.501 21.626 L58.597 21.626 L58.597 21.513 C58.597 16.359 55.628 13.894 49.689 13.894 C43.527 13.894 40.837 16.639 40.501 21.626 Z"/><path d="M68.846 37.536 L68.846 0 L74.896 0 L74.896 37.536 Z"/><path d="M79.265 23.642 C79.265 14.958 85.483 9.132 94.727 9.132 C104.027 9.132 110.246 14.958 110.246 23.642 C110.246 32.214 104.027 38.097 94.727 38.097 C85.483 38.097 79.265 32.214 79.265 23.642 Z M104.307 23.642 C104.307 17.704 101.506 14.455 94.727 14.455 C88.004 14.455 85.203 17.704 85.203 23.642 C85.203 29.525 88.004 32.718 94.727 32.718 C101.506 32.718 104.307 29.525 104.307 23.642 Z"/><path d="M125.088 37.536 L112.091 9.692 L118.758 9.692 L128.674 31.654 L129.122 31.654 L139.038 9.692 L145.593 9.692 L132.483 37.536 Z"/><path d="M147.55 23.642 C147.55 14.958 153.488 9.132 162.564 9.132 C171.192 9.132 177.075 13.894 177.075 22.354 C177.075 23.362 177.018 24.146 176.851 24.987 L153.209 24.987 C153.433 30.365 156.066 33.222 162.508 33.222 C168.334 33.222 170.744 31.317 170.744 28.012 L170.744 27.564 L176.794 27.564 L176.794 28.068 C176.794 34.007 170.968 38.097 162.676 38.097 C153.544 38.097 147.55 32.942 147.55 23.642 Z M153.264 21.626 L171.36 21.626 L171.36 21.513 C171.36 16.359 168.391 13.894 162.452 13.894 C156.29 13.894 153.6 16.639 153.264 21.626 Z"/><path d="M181.609 37.536 L181.609 0 L187.659 0 L187.659 37.536 Z"/><path d="M193.764 47.06 L193.764 41.57 L199.199 41.57 C201.663 41.57 202.672 40.898 203.513 38.993 L204.185 37.536 L190.459 9.692 L197.238 9.692 L204.353 24.483 L207.098 31.15 L207.546 31.15 L210.18 24.427 L216.734 9.692 L223.401 9.692 L208.891 40.561 C206.594 45.547 203.457 47.06 197.742 47.06 Z"/></clipPath></defs><image href="images/hero-olive-lens.jpg" x="0" y="-40" width="223.401" height="127" preserveAspectRatio="xMidYMid slice" clip-path="url(#wmc)"/></svg>
-  <div class="hero-bot">
-    <h2 class="hero-h">지중해 햇살로<br>여는 아침</h2>
+<section class="hero2" id="hero">
+  <figure class="hr-ph"><img src="images/hero-oil-light.jpg" alt="햇살 속에 흐르는 올리브오일과 올리브 가지" fetchpriority="high"></figure>
+  <ul class="hr-chips" aria-hidden="true"><li>One pouch</li><li>Two pills</li><li>Every morning</li></ul>
+  <div class="hr-card">
+    <span class="hr-k">Mediterranean morning</span>
+    <h2 class="hr-h">지중해 햇살로<br>여는 아침</h2>
+    <p>그리스 크레타섬의 올리브오일과 레몬,<br>하루 한 포에 담았어요.</p>
     <a class="btn" href="#news">와디즈 오픈 알림 받기</a>
   </div>
+  <svg id="lens" width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true"></svg>
 </section>
 
 <section class="sec stmt" id="product">
@@ -1599,9 +1650,9 @@ html.mo-js .mo-pin{display:block;position:sticky;top:0;height:100svh;min-height:
         <li class="rv"><i>01</i><span>숟가락에 따르고, 섞고, 병째 들고 다니기</span></li>
         <li class="rv"><i>02</i><span>오일의 느끼함, 레몬의 시큼함</span></li>
       </ul>
+      <div class="ans2 rv"><p>옐러블리는 그 아침을<br>한 포로 접었어요.</p><span>숟가락도 병도 없이, 찢고 두 알이면 끝.<br>맛 걱정 없이 물 한 모금이면 돼요.</span></div>
     </div>
   </div>
-  <p class="wrap note">올리브영 온라인몰 레몬즙 검색량, 전년 같은 기간 대비 2,479% 증가.<sup>1</sup><br>1. 세계일보, 2026.02.20 보도 인용. 올레샷은 식습관 트렌드를 소개한 것이며 특정 효과를 뜻하지 않아요.</p>
 </section>
 
 <section class="mo" id="motion" aria-label="한 포, 유리 속으로">
@@ -1684,7 +1735,7 @@ html.mo-js .mo-pin{display:block;position:sticky;top:0;height:100svh;min-height:
       <div class="pp-docs"><button class="pz" type="button" data-cap="원료 규격서 · 올리브오일 캡슐 원료의 등급과 규격"><img src="images/spec_doc.jpg" alt="올리브오일 원료 규격서" loading="lazy"><span>크게 보기</span></button></div>
     </div>
     <div class="pp" role="tabpanel" id="pp-3" aria-labelledby="pt-3" hidden>
-      <p class="pp-what">레몬 캡슐에 들어가는 유산균 원료에 대해 원료사가 등록한 특허 2건이에요. 원료사 요청으로 명칭은 가렸어요.</p>
+      <p class="pp-what">레몬 캡슐에 들어가는 유산균 원료에 대해 원료사가 등록한 특허 2건이에요.</p>
       <div class="pp-docs two"><button class="pz" type="button" data-cap="특허 제10-1750468호 · 유산균 원료 특허증"><img src="images/patent_13.jpg" alt="특허증 제10-1750468호" loading="lazy"><span>제10-1750468호</span></button><button class="pz" type="button" data-cap="특허 제10-1860513호 · 유산균 원료 특허증"><img src="images/patent_14.jpg" alt="특허증 제10-1860513호" loading="lazy"><span>제10-1860513호</span></button></div>
     </div>
     </div></div>
@@ -1699,7 +1750,7 @@ html.mo-js .mo-pin{display:block;position:sticky;top:0;height:100svh;min-height:
       <figure class="box-ph rv"><img src="images/la-flatlay.jpg" alt="리본과 함께 놓인 레몬 아우라 상자 두 개와 파우치 세 장" loading="lazy"></figure>
       <div class="rv">
         <h2 class="h2">14포 한 상자,<br>두 상자면 28일.</h2>
-        <p class="lead" style="margin-top:20px">얇은 매트 종이 상자 안에 반투명 파우치를 담았어요. 하루치씩 꺼내 가방에 넣으면 끝이에요.</p>
+        <p class="lead" style="margin-top:20px">얇은 매트 종이 상자 안에 반투명 파우치를 담았어요.<br>하루치씩 꺼내 가방에 넣으면 끝이에요.</p>
         <ol class="days3">
           <li><b>Day 1–7</b>물컵 옆에 한 포를 놓아두기</li>
           <li><b>Day 8–14</b>생각하기 전에 손이 먼저 가는 아침</li>
@@ -1727,7 +1778,7 @@ html.mo-js .mo-pin{display:block;position:sticky;top:0;height:100svh;min-height:
     <div class="gr-head rv"><h3>오픈 알림을 신청하면</h3></div>
     <ul class="rew two rv">
       <li class="rw1"><span class="rw-n">01</span><span class="cap">Open alarm</span><b>오픈 당일 리마인드</b><p>와디즈 프로젝트가 열리는 날,<br>가장 먼저 알려드려요.</p></li>
-      <li class="rw2"><span class="rw-n">02</span><span class="cap">Benefit</span><b>신청자 혜택은<br>2027년 2월 공개</b><p>신청자 혜택은 와디즈 오픈 때<br>프로젝트 페이지에서 공개돼요.</p></li>
+      <li class="rw2"><span class="rw-n">02</span><span class="cap">Benefit</span><b>신청자 혜택은<br>3월 중 공개</b><p>알림 신청자를 위한 혜택은<br>3월 중에 공개돼요.</p></li>
     </ul>
   </div>
 </section>
