@@ -1572,6 +1572,41 @@ html.mo-js .mo-pin{display:block;position:sticky;top:0;height:100svh;min-height:
 }
 @media(max-width:760px){.stmt p.cap{font-size:23px!important;letter-spacing:-.01em}}
 @media(max-width:760px){.stmt p.cap .mbk{display:block}.stmt p.cap{font-size:28px!important}}
+/* v5 1210d: 히어로 — 서리 낀 유리 너머로 해가 떠오르는 모션 */
+.pp-note{margin-top:22px!important}
+.hx{position:relative;height:170vh}
+.hx-pin{position:sticky;top:0;height:100svh;min-height:560px;padding:clamp(70px,8vw,92px) clamp(10px,1.4vw,22px) clamp(10px,1.4vw,22px)}
+.hx-frame{position:relative;height:100%;border-radius:clamp(24px,3vw,44px);overflow:hidden;--sx:72%;--sy:44%;--sr:0px;--clear:0}
+.hx-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform:scale(calc(1.08 - var(--clear)*.08))}
+.hx-frost{position:absolute;inset:0;background:linear-gradient(160deg,rgba(251,248,241,.62),rgba(255,246,206,.42) 55%,rgba(243,242,238,.5));-webkit-backdrop-filter:blur(26px) saturate(120%);backdrop-filter:blur(26px) saturate(120%);
+  -webkit-mask-image:radial-gradient(circle at var(--sx) var(--sy),transparent calc(var(--sr) - 2px),#000 calc(var(--sr) + 46px));mask-image:radial-gradient(circle at var(--sx) var(--sy),transparent calc(var(--sr) - 2px),#000 calc(var(--sr) + 46px))}
+.hx-sun{position:absolute;left:var(--sx);top:var(--sy);width:calc(var(--sr)*2 + 60px);aspect-ratio:1;translate:-50% -50%;pointer-events:none;opacity:calc(1 - var(--clear)*1.6)}
+.hx-sun svg{width:100%;height:100%;overflow:visible;animation:hxspin 40s linear infinite}
+.hx-rim{fill:none;stroke:rgba(255,255,255,.75);stroke-width:.6}
+.hx-sun text{font:600 6.4px/1 Inter,'FreesentationKR',sans-serif;letter-spacing:.34em;fill:rgba(62,61,55,.72)}
+@keyframes hxspin{to{transform:rotate(360deg)}}
+.hx-tx{position:absolute;left:clamp(24px,4vw,72px);bottom:clamp(28px,5vw,80px);max-width:560px;opacity:calc(1 - var(--clear)*1.4);transform:translateY(calc(var(--clear)*-40px))}
+.hx-k{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--ch2)}
+.hx-h{margin:14px 0 18px;font-size:clamp(44px,6vw,96px);font-weight:500;line-height:1.04;letter-spacing:-.055em;color:var(--ch)}
+.hx-h span{display:block;overflow:hidden;padding-bottom:.06em}
+.hx-h i{display:block;font-style:normal;transform:translateY(105%);transition:transform 1.3s var(--ease)}
+.hx-h span+span i{transition-delay:.12s}
+.hx.ready .hx-h i{transform:none}
+.hx-p{font-size:var(--fs-b);color:var(--ch2);margin-bottom:24px;opacity:0;transition:opacity 1s var(--ease) .5s}
+.hx-tx .btn{background:var(--ch)!important;color:#FBF8F1!important;opacity:0;transition:opacity 1s var(--ease) .65s}
+.hx.ready .hx-p,.hx.ready .hx-tx .btn{opacity:1}
+.hx-cue{position:absolute;right:clamp(24px,4vw,64px);bottom:clamp(28px,4vw,56px);font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--ch2);opacity:calc(.9 - var(--clear)*3)}
+@media(max-width:760px){
+  .hx{height:150vh}
+  .hx-pin{padding:76px 8px 8px}
+  .hx-frame{border-radius:26px;--sx:50%;--sy:32%}
+  .hx-tx{left:22px;right:22px;bottom:24px}
+  .hx-h{font-size:clamp(40px,12vw,52px)}
+  .hx-tx .btn{width:100%;justify-content:center}
+  .hx-cue{display:none}
+  .hx-frost{-webkit-backdrop-filter:blur(18px) saturate(120%);backdrop-filter:blur(18px) saturate(120%)}
+}
+@media(prefers-reduced-motion:reduce){.hx{height:auto}.hx-pin{position:relative;height:100svh}.hx-sun svg{animation:none}.hx-h i{transform:none;transition:none}.hx-p,.hx-tx .btn{opacity:1}}
 </style>
 </head>
 <body>
@@ -1613,14 +1648,24 @@ html.mo-js .mo-pin{display:block;position:sticky;top:0;height:100svh;min-height:
   <figure class="in-ph"><img src="images/la-intro.jpg" alt="창가에 놓인 열린 레몬 아우라 상자와 닫힌 상자, 반투명 파우치" fetchpriority="high"><span class="chip c1" aria-hidden="true">Lemon softgel</span><span class="chip c2" aria-hidden="true">Olive oil softgel</span><figcaption><b>14</b>pouches<br>one box</figcaption></figure>
   <p class="in-cue" aria-hidden="true">Scroll<i></i></p>
 </section>
-<section class="hero2" id="hero">
-  <figure class="hr-ph"><img src="images/hero-oil-light.jpg" alt="햇살 속에 흐르는 올리브오일과 올리브 가지" fetchpriority="high"></figure>
-  <ul class="hr-chips" aria-hidden="true"><li>One pouch</li><li>Two pills</li><li>Every morning</li></ul>
-  <div class="hr-card">
-    <span class="hr-k">Mediterranean morning</span>
-    <h2 class="hr-h">지중해 햇살로<br>여는 아침</h2>
-    <p>그리스 크레타섬의 올리브오일과 레몬,<br>하루 한 포에 담았어요.</p>
-    <a class="btn" href="#news">와디즈 오픈 알림 받기</a>
+<section class="hx" id="hero" aria-label="지중해 햇살로 여는 아침">
+  <div class="hx-pin">
+    <div class="hx-frame">
+      <img class="hx-img" src="images/hero-oil-light.jpg" alt="햇살 속에 흐르는 올리브오일과 올리브 가지" fetchpriority="high">
+      <div class="hx-frost" aria-hidden="true"></div>
+      <div class="hx-sun" aria-hidden="true">
+        <svg viewBox="0 0 200 200"><defs><path id="hxRing" d="M100,100 m-86,0 a86,86 0 1,1 172,0 a86,86 0 1,1 -172,0"/></defs>
+          <circle cx="100" cy="100" r="99" class="hx-rim"/>
+          <text><textPath href="#hxRing">ONE POUCH · TWO PILLS · EVERY MORNING · ONE POUCH · TWO PILLS · EVERY MORNING ·</textPath></text></svg>
+      </div>
+      <div class="hx-tx">
+        <span class="hx-k">Mediterranean morning</span>
+        <h2 class="hx-h"><span><i>지중해 햇살로</i></span><span><i>여는 아침</i></span></h2>
+        <p class="hx-p">그리스 크레타섬의 올리브오일과 레몬,<br>하루 한 포에 담았어요.</p>
+        <a class="btn" href="#news">와디즈 오픈 알림 받기</a>
+      </div>
+      <p class="hx-cue" aria-hidden="true">Scroll to clear</p>
+    </div>
   </div>
   <svg id="lens" width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true"></svg>
 </section>
@@ -1739,8 +1784,8 @@ html.mo-js .mo-pin{display:block;position:sticky;top:0;height:100svh;min-height:
       <p class="pp-what">레몬 캡슐에 들어가는 유산균 원료에 대해 원료사가 등록한 특허 2건이에요.</p>
       <div class="pp-docs two"><button class="pz" type="button" data-cap="특허 제10-1750468호 · 유산균 원료 특허증"><img src="images/patent_13.jpg" alt="특허증 제10-1750468호" loading="lazy"><span>제10-1750468호</span></button><button class="pz" type="button" data-cap="특허 제10-1860513호 · 유산균 원료 특허증"><img src="images/patent_14.jpg" alt="특허증 제10-1860513호" loading="lazy"><span>제10-1860513호</span></button></div>
     </div>
+    <p class="note pp-note">특허는 원료사가 보유한 원료에 관한 것으로, 본 제품의 효능 인정이나 질환 관련 효과를 뜻하지 않아요.<br>본 제품은 건강기능식품이 아니며, 질병의 예방 및 치료를 위한 의약품이 아닙니다.</p>
     </div></div>
-    <p class="note">특허는 원료사가 보유한 원료에 관한 것으로, 본 제품의 효능 인정이나 질환 관련 효과를 뜻하지 않아요.<br>본 제품은 건강기능식품이 아니며, 질병의 예방 및 치료를 위한 의약품이 아닙니다.</p>
   </div>
   <dialog class="pdlg" id="pdlg" aria-label="서류 크게 보기"><figure><img id="pdlgImg" src="" alt=""><figcaption id="pdlgCap"></figcaption></figure><button class="pdlg-x" type="button" id="pdlgX" aria-label="닫기">닫기</button></dialog>
 </section>
@@ -2024,6 +2069,38 @@ addEventListener('pointermove',function(e){var t=e.target;c.classList.toggle('al
     if(f&&box){var past=box.getBoundingClientRect().top<innerHeight*.6,end=(open&&open.getBoundingClientRect().top<innerHeight)||(foot&&foot.getBoundingClientRect().top<innerHeight);f.classList.toggle('on',past&&!end)}
   }
   addEventListener('scroll',function(){requestAnimationFrame(on)},{passive:true});addEventListener('resize',on);on();
+})();
+</script>
+<script>
+/* v5 히어로: 해가 떠오르며 서리 낀 유리에 맑은 창이 열리고, 스크롤하면 유리 전체가 걷힘 */
+(function(){
+  var sec=document.getElementById('hero');if(!sec||!sec.classList.contains('hx'))return;
+  var fr=sec.querySelector('.hx-frame'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var mob=function(){return innerWidth<=760};
+  var t0=performance.now(),rise=reduce?1:0,mx=0,my=0,tx=0,ty=0,raf=0;
+  if(!reduce&&matchMedia('(hover:hover) and (pointer:fine)').matches){fr.addEventListener('pointermove',function(e){var r=fr.getBoundingClientRect();tx=((e.clientX-r.left)/r.width-.5)*40;ty=((e.clientY-r.top)/r.height-.5)*30;go()});fr.addEventListener('pointerleave',function(){tx=ty=0;go()})}
+  function frame(now){
+    raf=0;
+    if(!reduce){rise=Math.min(1,(now-t0)/2400)}
+    var e=1-Math.pow(1-rise,3);
+    var r=fr.getBoundingClientRect(),W=r.width,H=r.height;
+    var h=sec.offsetHeight-innerHeight,p=reduce?0:Math.max(0,Math.min(1,-sec.getBoundingClientRect().top/(h||1)));
+    var cp=Math.pow(Math.max(0,(p-.08)/.92),1.4);
+    var base=mob()?Math.min(W*.3,130):Math.min(W*.15,210);
+    var far=Math.hypot(W,H);
+    var sr=base*e+(far-base)*cp;
+    var bx=mob()?50:56,by=mob()?32:42;
+    var sy=by+(1-e)*70;
+    mx+=(tx-mx)*.08;my+=(ty-my)*.08;
+    fr.style.setProperty('--sx','calc('+bx+'% + '+mx.toFixed(1)+'px)');
+    fr.style.setProperty('--sy','calc('+sy.toFixed(2)+'% + '+my.toFixed(1)+'px)');
+    fr.style.setProperty('--sr',sr.toFixed(1)+'px');
+    fr.style.setProperty('--clear',cp.toFixed(3));
+    if(rise<1||Math.abs(tx-mx)>.2||Math.abs(ty-my)>.2)go();
+  }
+  function go(){if(!raf)raf=requestAnimationFrame(frame)}
+  addEventListener('scroll',go,{passive:true});addEventListener('resize',go);
+  requestAnimationFrame(function(){sec.classList.add('ready');go()});
 })();
 </script>
 </body>
